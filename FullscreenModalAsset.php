@@ -3,7 +3,6 @@
 namespace yii2assets\fullscreenmodal;
 
 use yii\web\AssetBundle;
-use yii\web\View;
 
 /**
  * PdfJs Asset bundle

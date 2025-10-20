@@ -2,11 +2,7 @@
 
 namespace yii2assets\fullscreenmodal;
 
-use Yii;
-use yii\helpers\ArrayHelper;
-use yii\bootstrap\Widget;
-use yii\bootstrap\Html;
-use yii\bootstrap\Modal;
+use yii\bootstrap5\Modal;
 
 /**
  * Fullscreen Modal
